@@ -24,8 +24,12 @@ for(i=1; i<=100; i++) {
     } else if (i % 5 === 0){
        message =  "Buzz";
     }
+    // quando non è divisibile per 5 o per 3, risulta solo il numero
+    else {
+        message = i;
+    }
 
     // stampa del numero con il risultato quando presente 
-    console.log(i, message)
+    console.log(message)
 
 }
